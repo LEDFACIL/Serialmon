@@ -386,3 +386,48 @@ details li {
 .validation-error {
     border-color: #ff6b6b !important;
 }
+
+/* Tema Lasso-Tech */
+:root {
+    color-scheme: dark;
+    --bg: #0a1018;
+    --panel: #111b27;
+    --edge: #253547;
+    --muted: #a1b2c5;
+    --mint: #79e9bd;
+    --text: #f1f5fb;
+}
+body {
+    background: radial-gradient(ellipse at 60% 0, #18273a, var(--bg) 65%);
+    color: var(--text);
+    font: 16px system-ui, sans-serif;
+    padding: clamp(12px, 3vw, 32px);
+}
+.container { background: var(--panel); border: 1px solid var(--edge); }
+header { background: var(--panel); text-align: left; border-bottom: 1px solid var(--edge); }
+header h1 { margin-top: 12px; font-size: clamp(1.65rem, 4vw, 2.4rem); letter-spacing: -.04em; }
+header p, details p, .footer { color: var(--muted); }
+.connection-panel, details { background: var(--panel); border-color: var(--edge); }
+.status.connected { background: #142c25; border-color: #285442; color: #aef1d2; }
+.status.disconnected { background: #30202d; border-color: #583749; color: #ffc6d0; }
+.btn, .select { color: var(--text); background: #172432; border: 1px solid #36485c; }
+.btn-primary { background: var(--mint); border-color: var(--mint); color: #09251d; }
+.btn-primary:hover:not(:disabled) { background: #a2f3d4; transform: none; }
+.btn-secondary:hover:not(:disabled) { background: #27394b; }
+.terminal-container { border-color: var(--edge); }
+.terminal-header { background: #172432; flex-wrap: wrap; gap: 8px; }
+.terminal-header-right { flex-wrap: wrap; }
+.terminal { background: var(--bg); }
+.terminal, .terminal pre, .terminal-line { color: #c3efdf; }
+#commandInput, #commandInput:disabled { background: var(--bg); color: var(--text); border-color: var(--edge); min-width: 0; }
+#commandInput:focus, #customBaudrate:focus { border-color: var(--mint); }
+.btn:focus-visible, .select:focus-visible, #commandInput:focus-visible, a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--mint);
+    outline-offset: 2px;
+}
+details p { margin-top: 10px; }
+details ul { margin: 12px 0 0 20px; }
+.back-site { display: inline-block; text-decoration: none; padding: 6px 10px; border: 1px solid var(--edge); border-radius: 7px; font-weight: 650; }
+.back-site, details a, .footer a { color: var(--mint); }
+.back-site:hover { border-color: var(--mint); }
+.footer { background: var(--panel); border-top: 1px solid var(--edge); }
