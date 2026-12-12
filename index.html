@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Serial Monitor Online</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=lasso-2026">
 </head>
 <body>
     <div class="container">
         <header>
+            <a class="back-site" href="https://lasso-tech.com/">← Volver a Lasso-Tech</a>
             <h1>💻 Serial Monitor Online</h1>
             <p>Vincula tu sistema directamente desde el navegador</p>            
         </header>
@@ -87,10 +88,23 @@
             </details>
         </div>
 
+        <section class="help-section" aria-labelledby="driver-title">
+            <details>
+                <summary id="driver-title">¿La computadora no reconoce el dispositivo?</summary>
+                <p>Prueba primero con un cable USB que transmita datos. Si el puerto sigue sin aparecer, identifica el chip USB a serial de tu placa e instala el controlador correspondiente para tu sistema operativo.</p>
+                <ul>
+                    <li><a href="https://www.wch-ic.com/downloads/CH341SER_EXE.html" target="_blank" rel="noopener noreferrer">CH340 / CH341 · WCH</a> (Windows)</li>
+                    <li><a href="https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers" target="_blank" rel="noopener noreferrer">CP210x · Silicon Labs</a></li>
+                    <li><a href="https://ftdichip.com/drivers/vcp-drivers/" target="_blank" rel="noopener noreferrer">FTDI · controladores VCP</a></li>
+                </ul>
+                <p>Después de instalarlo, reconecta el dispositivo y vuelve a pulsar «Conectar Puerto Serial».</p>
+            </details>
+        </section>
+
         <!-- Pie de página dentro del contenedor -->
         <footer class="footer">
             ©<span id="year"></span> Serial Monitor Online By 
-            <a href="https://lasso-tech.com/">Lasso-Tech</a> / GitHub <a href="https://github.com/LEDFACIL/Serialmon">repo...</a>
+            <a href="https://lasso-tech.com/">Lasso-Tech</a> / GitHub <a href="https://github.com/LEDFACIL/Serialmon">Repositorio en GitHub</a>
         </footer>
     </div>
 
