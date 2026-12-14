@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Serial Monitor Online</title>
     <link rel="stylesheet" href="styles.css?v=lasso-2026">
+
+<link rel="stylesheet" href="https://lasso-tech.com/estilos-tools.css">
 </head>
 <body>
     <div class="container">
         <header>
-            <a class="back-site" href="https://lasso-tech.com/">← Volver a Lasso-Tech</a>
+            <nav class="lt-tool-nav" aria-label="Navegación de Tools"><a href="https://lasso-tech.com/tools/">Volver a Tools</a><a href="https://lasso-tech.com/contacto/">Contactar al Autor</a></nav>
             <h1>💻 Serial Monitor Online</h1>
             <p>Vincula tu sistema directamente desde el navegador</p>            
         </header>
@@ -102,17 +104,10 @@
         </section>
 
         <!-- Pie de página dentro del contenedor -->
-        <footer class="footer">
-            ©<span id="year"></span> Serial Monitor Online By 
-            <a href="https://lasso-tech.com/">Lasso-Tech</a> / GitHub <a href="https://github.com/LEDFACIL/Serialmon">Repositorio en GitHub</a>
-        </footer>
+        <p class="lt-tool-feedback">Gracias al feedback con clientes, visitantes y usuarios actualizamos permanentemente nuestros aplicativos para elevar la calidad de experiencia con nuestras soluciones.</p>
+<footer class="lt-tool-footer"><p>©2026 Serial Monitor Online · Por <a href="https://lasso-tech.com/">Lasso-Tech</a> · <a href="https://github.com/LEDFACIL/Serialmon">Repositorio en GitHub</a></p></footer>
     </div>
 
     <script src="serial.js"></script>
-
-    <script>
-        // Año automático
-        document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
 </body>
 </html>
