@@ -42,7 +42,7 @@ Si tu dispositivo no aparece en la lista, generalmente se debe a que necesita un
     - **Dispositivos con FTDI**: [Driver FTDI VCP](https://ftdichip.com/drivers/vcp-drivers/).
 
 > 💡 **Foros de referencia**: Para ayuda específica con drivers, puedes consultar comunidades como:
-> - [Foro de Arduino en español](https://forum.arduino.cc/c/internacional/espanol/138)
+> - [Foro de Arduino en español](https://forum.arduino.cc/c/international/espanol/48/)
 > - [ESP32.com Forum](https://www.esp32.com/)
 > - [Stack Overflow](https://stackoverflow.com/questions/tagged/serial-port)
 
